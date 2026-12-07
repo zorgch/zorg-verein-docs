@@ -8,7 +8,7 @@ Restaurant Gschwend, St.Gallen, 23.12.2025
 - Stimmenzähler: Domi
 
 ## Anwesende Vereinsmitglieder: 18
-- real: Claudio, David, Sandro, Flo, Maria, Matthias Schawalder, Domi, Nico, Bert, Tabea, Vreni, Armin, Christian, Pascal, Oli, Hans, Alexander Metzger, Manuel Graf
+- Claudio, David, Sandro, Flo, Maria, Matthias Schawalder, Domi, Nico, Bert, Tabea, Vreni, Armin, Christian, Pascal, Oli, Hans, Alexander Metzger, Manuel Graf
 - Absolutes Mehr: 10
 
 ## Nicht anwesende Vereinsmitglieder: 6
