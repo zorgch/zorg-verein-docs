@@ -28,7 +28,7 @@ Restaurant Gschwend, St.Gallen, 23.12.2025
 
 ## Bericht des Kassiers
 ### Nicht zahlende Mitglieder
-- 4 (tschuder, duke, häne, Klaudermann T. Spargelzack) TODO
+- 3 (tschuder, duke, häne)
 
 ### Genehmigung Jahresrechnung 2025 und Budget 2026
 - 17 Ja, 0 Nein, 1 Enthaltungen 
