@@ -1,36 +1,37 @@
-zorg Verein Statuten
-======
+# zorg Verein Statuten
+
 ---
-`Version 5.0.0, 23.12.2019`
+`Version 6.0.0, 23.12.2026`
 
-##### Inhaltsverzeichnis
+Inhaltsverzeichnis
 
-- [Name](#markdown-header-name)
-- [Sitz](#markdown-header-sitz)
-- [Zwecke](#markdown-header-zwecke)
-- [Mittel](#markdown-header-mittel)
-- [Mitglieder](#markdown-header-mitglieder)
-  - [Mitgliederbeiträge](#markdown-header-mitgliederbeitrage)
-  - [Austritt](#markdown-header-austritt)
-  - [Ausschluss](#markdown-header-ausschluss)
-- [Organe des Vereins](#markdown-header-organe-des-vereins)
-- [Die Generalversammlung (GV)](#markdown-header-die-generalversammlung-gv)
-  - [Befugnisse](#markdown-header-befugnisse)
-  - [Beschlussfähigkeit](#markdown-header-beschlussfahigkeit)
-- [Der Vorstand](#markdown-header-der-vorstand)
-- [Das \[z\]-Gremium](#markdown-header-das-z-gremium)
-- [Die Kenner](#markdown-header-die-kenner)
-- [Der Serveradministrator](#markdown-header-der-serveradministrator)
-- [Der Event Manager](#markdown-header-der-event-manager)
-- [Notfallrecht](#markdown-header-notfallrecht)
-- [Auflösung des Vereins](#markdown-header-auflosung-des-vereins)
-- [Haftung](#markdown-header-haftung)
-- [Unterschrift](#markdown-header-unterschrift)
-- [Vereinskonto](#markdown-header-vereinskonto)
-- [Dienstleistungen an Dritte](#markdown-header-dienstleistungen-an-dritte)
-- [Datenschutz](#markdown-header-datenschutz)
-- [Inkrafttreten, Gültigkeit und Version](#markdown-header-inkrafttreten-gultigkeit-und-version)
+- [Name](#name)
+- [Sitz](#sitz)
+- [Zwecke](#zwecke)
+- [Mittel](#mittel)
+- [Mitglieder](#mitglieder)
+  - [Mitgliederbeiträge](#mitgliederbeiträge)
+  - [Austritt](#austritt)
+  - [Ausschluss](#ausschluss)
+- [Organe des Vereins](#organe-des-vereins)
+- [Die Generalversammlung (GV)](#die-generalversammlung-gv)
+  - [Befugnisse](#befugnisse)
+  - [Beschlussfähigkeit](#beschlussfähigkeit)
+- [Der Vorstand](#der-vorstand)
+- [Das \[z\]-Gremium](#das-z-gremium)
+- [Die Kenner](#die-kenner)
+- [Der Serveradministrator](#der-serveradministrator)
+- [Der Event Manager](#der-event-manager)
+- [Notfallrecht](#notfallrecht)
+- [Auflösung des Vereins](#auflösung-des-vereins)
+- [Haftung](#haftung)
+- [Unterschrift](#unterschrift)
+- [Vereinskonto](#vereinskonto)
+- [Dienstleistungen an Dritte](#dienstleistungen-an-dritte)
+- [Datenschutz](#datenschutz)
+- [Inkrafttreten, Gültigkeit und Version](#inkrafttreten-gültigkeit-und-version)
 
+---
 
 ## Name
 
@@ -42,46 +43,49 @@ Der Verein hat seinen Sitz in St. Gallen, Schweiz.
 
 ## Zwecke
 
-  - Betrieb und Finanzierung des vereinseigenen Servers
+- Betrieb und Finanzierung einer vereinseigenen Serverinstanz
 
-  - Betrieb der Vereinswebsite `zorg.ch` und dem IRC-Server
+- Betrieb der Vereinswebsite `zorg.ch` und einem IRC-Server
 
-  - Gemeinsamer Besuch von Anlässen
+- Gemeinsamer Besuch von Anlässen
 
-  - Organisation von Anlässen
+- Organisation von Anlässen
 
-  - Förderung der digitalen Kultur
+- Förderung der digitalen Kultur
 
-  - Monatliches Treffen am 23. des Monats um 19:00 Uhr (Ortszeit, GMT+1)
-    am Hauptbahnhof St. Gallen
+- Monatliches Treffen am 23. des Monats um 19:00 Uhr (Ortszeit) am Hauptbahnhof St. Gallen
 
 Der Verein ist politisch und konfessionell neutral.
 
 ## Mittel
 
-Zur Verfolgung der Vereinszwecke verfügt der Verein über die Beiträge der Mitglieder sowie über Einkünfte aus Vereinsaktivitäten. Über die Verwendung von Überschüssen, welche nicht für den Betrieb des vereinseigenen Servers und entsprechender Rücklagen benötigt werden, verfügt, im Sinne der Vereinszwecke, die GV. Vereinsaktivitäten müssen kostendeckend sein. Der Verein kann nebst den erwähnten Einkünften auch Zuwendungen aller Art entgegennehmen, insbesondere auch Mehrbeiträge von Mitgliedern, welche als Spenden betrachtet werden.
+Zur Verfolgung der Vereinszwecke verfügt der Verein über die Beiträge der Mitglieder sowie über Einkünfte aus Vereinsaktivitäten. Über die Verwendung von Überschüssen, welche nicht für den Serverbetrieb und entsprechende Rücklagen benötigt werden, verfügt, im Sinne der Vereinszwecke, die GV. Vereinsaktivitäten müssen kostendeckend sein. Der Verein kann nebst den erwähnten Einkünften auch Zuwendungen und Spenden aller Art sowie Subventionen entgegennehmen, insbesondere auch Mehrbeiträge von Mitgliedern, welche als Spenden betrachtet werden.
 
-Als Übersicht der geplanten und effektiven Einnahmen und Ausgaben während des Geschäftsjahres, wird durch den Kassier ein Budget und eine Rechnung geführt. Dieses muss jeweils der GV vorgelegt werden.
+Als Übersicht der geplanten und effektiven Einnahmen und Ausgaben während des Geschäftsjahres, wird durch den Kassier Buch geführt. Diese Buchführung muss jeweils der GV vorgelegt werden.
 
-Das Geschäftsjahr des Vereins beginnt jeweils am 01. Januar und endet am 31. Dezember des darauffolgenden Jahres.
+Das Geschäftsjahr des Vereins beginnt jeweils am 01. Januar und endet am 31. Dezember des gleichen Jahres.
 
 ## Mitglieder
 
-Jede natürliche und juristische Person kann Vereinsmitglied werden, Aufnahmegesuche sind an ein Vorstandsmitglied zu richten. Über die Aufnahme entscheidet der Vorstand, die GV hat ein Vetorecht. Der Aktuar pflegt eine Mitgliederliste über die aktuellen Mitgliederbestände, deren Eintrittsdatum sowie aktuelle Kontaktmöglichkeiten (Vor- und Nachname, E-Mailadresse). Diese Liste ist nicht öffentlich einsehbar und dient lediglich dem Vorstand zur Kontaktmöglichkeit von Mitgliedern.
+Jede natürliche und juristische Person kann Vereinsmitglied werden. Aufnahmegesuche sind an ein Vorstandsmitglied zu richten. Über die Aufnahme entscheidet der Vorstand, die GV hat ein Vetorecht. Der Aktuar pflegt eine Mitgliederliste über die aktuellen Mitgliederbestände, deren Eintrittsdatum sowie aktuelle Kontaktmöglichkeiten (Vor- und Nachname, E-Mailadresse). Diese Liste ist nicht öffentlich einsehbar und dient lediglich dem Vorstand zur Kontaktmöglichkeit von Mitgliedern.
 
 Mitglieder haben Anspruch auf einen Benutzeraccount auf dem vereinseigenen Server, welcher mit einem eigenen Userhome einhergeht, welches jedem Mitglied für die eigenen Zwecke und Interessen zur freien Verfügung steht. Der Zugriff auf das eigene Userhome auf dem Server erfolgt grundsätzlich mittels SSH.
 
 ### Mitgliederbeiträge
 
-Die Mitgliederbeiträge betragen CHF 23.– pro Jahr und sind einmal jährlich zu begleichen (vorzugsweise per elektronischer Banküberweisung). Höhere Zuwendungen aus den Mitgliederbeiträgen werden als Spenden betrachtet.
+Die Mitgliederbeiträge betragen CHF 23.– pro Jahr und sind einmal jährlich zu begleichen (vorzugsweise per elektronischer Banküberweisung). Zuwendungen welche den festgelegten Mitgliederbeitrag übersteigen, werden als Spenden betrachtet.
+
+Ehrenmitglieder sind vom Beitrag befreit. Einzelne Mitglieder des \[z\]-Gremiums, der Kenner, sowie der Serveradministrator und Event Manager können, auf Beschluss des Vorstands, von der Beitragspflicht des Mitgliederbeitrags befreit werden, behalten aber die gleichen Rechte wie Vereinsmitglieder.
 
 ### Austritt
 
-Grundsätzlich ist ein Austritt aus dem Verein jederzeit möglich. Der Austritt muss aber mit einer Frist von mindestens einem Monat auf ein Monatsende schriftlich an den Vorstand eingereicht werden. Eine Begründung für den Austritt wird begrüsst.
+Grundsätzlich ist ein Austritt aus dem Verein jederzeit möglich. Der Austritt muss mit einer Frist von mindestens einem Monat auf ein Monatsende schriftlich an den Vorstand eingereicht werden. Eine Begründung für den Austritt wird begrüsst.
+
+// TODO: Auf Jahresende, aufgrund Umgang mit Mitgliederbeitrag im laufenden GJ?
 
 ### Ausschluss
 
-Ein Mitglied kann jederzeit mit Grundangabe aus dem Verein ausgeschlossen werden. Ein Ausschlussentscheid wird durch den Vorstand gefällt und begründet. Ein Mitglied kann gegen den Ausschlussentscheid Rekurs einlegen, was zur Folge hat, dass dieser an der nächsten Generalversammlung behandelt wird.
+Ein Mitglied kann jederzeit unter Grundangabe aus dem Verein ausgeschlossen werden. Ein Ausschlussentscheid wird durch den Vorstand gefällt und begründet. Ein Mitglied kann gegen den Ausschlussentscheid Rekurs einlegen, was zur Folge hat, dass selbiger an der nächsten Generalversammlung behandelt wird.
 
 ## Organe des Vereins
 
@@ -101,9 +105,9 @@ Ein Mitglied kann jederzeit mit Grundangabe aus dem Verein ausgeschlossen werden
 
 Das oberste Organ des Vereins ist die Generalversammlung. Eine ordentliche Generalversammlung findet jährlich statt. Datum, Zeit und Ort wird durch den Vorstand bestimmt.
 
-Zur Generalversammlung werden die Mitglieder vier Wochen im Voraus schriftlich eingeladen. Dem Schreiben liegt als Beilage die vom Präsidenten erarbeitete Traktandenliste bei. Diese ist durch die Mitglieder zu prüfen und allfällige Ergänzungen sind innerhalb von zwei Wochen an den Präsidenten zu richten. Eine Woche vor der GV wird der finale Versand an die Mitglieder gemacht.
+Zur Generalversammlung werden die Mitglieder vier Wochen im Voraus schriftlich eingeladen. Der Einladung liegt als Beilage die vom Präsidenten erarbeitete Traktandenliste bei. Diese ist durch die Mitglieder zu prüfen und allfällige Ergänzungen sind innerhalb von zwei Wochen an den Präsidenten zu richten. Eine Woche vor der GV wird der finale Versand an die Mitglieder gemacht.
 
-Die GV wählt jährlich den Vorstand, den Serveradministrator und den Event Manager. Der GV obliegt die Abnahme des Jahresberichtes und der Jahresrechnung. Die GV behandelt zudem allfällige Ausschlussrekurse.
+Die GV wählt jährlich den Vorstand, den Serveradministrator und den Event Manager. Der GV obliegt die Abnahme des Jahresberichts und der Jahresrechnung, sowie die Entlastung des Vorstands. Die GV behandelt zudem allfällige Ausschlussrekurse.
 
 Der Aktuar ist dafür zuständig, dass ein ordentliches und vollständiges Protokoll der jeweiligen GV zusammengetragen wird. Er kann dazu einen oder mehrere Protokollschreiber benennen. Der Aktuar kümmert sich darum, dass die Protokolle für die Mitglieder zugänglich veröffentlicht werden und setzt diese über die Veröffentlichung in Kenntnis.
 
@@ -111,10 +115,11 @@ Der Aktuar ist dafür zuständig, dass ein ordentliches und vollständiges Proto
 
 1. Änderung der Statuten
 2. Genehmigung des Protokolls der letzten Generalversammlung
-3. Genehmigung des Jahresberichtes
+3. Genehmigung des Jahresbericht (Geschäftsbericht)
 4. Abnahme der Jahresrechnung und des Budgets für das folgende Geschäftsjahr
-5. Wahl und Abberufung des Vorstandes, des Serveradministrators, des Event Managers und einer Revisionsstelle
-6. Auflösung des Vereins
+5. Entlastung (Décharge), Wahl und Abberufung des Vorstand
+6. Wahl des Serveradministrator, des Event Manager und einer Revisionsstelle
+7. Auflösung des Vereins
 
 ### Beschlussfähigkeit
 
@@ -130,9 +135,11 @@ Der Vorstand besteht aus dem Präsidenten, dem Aktuar und dem Kassier. Der Vorst
 
 Die Vorstandsmitglieder sind Teil der "Administrator"-Gruppe auf dem Git-Repository des Vereins. Die damit einhergehende Möglichkeit des Erteilen oder Entziehen von Zugängen auf den Quelltext der Vereinswebsite sind jeweils von dem Serveradministrator bestätigen zu lassen. Alle Vorstandsmitglieder sind in der Rolle "Reviewer" im Git-Repository für die Vereins-Dokumentationen hinterlegt, um allfällige Beiträge oder Änderungswünsche (Pull-Requests) überprüfen, freigeben oder ablehnen zu können.
 
+Vorstandsmitglieder müssen Mitglied im Verein sein.
+
 ## Das \[z\]-Gremium
 
-Die Mitglieder des \[z\]-Gremiums dürfen sich im Internet oder auf ihrer Kleidung mit einem \[z\] schmücken. Ein Mitglied wird durch die Aufnahme in das \[z\]-Gremium automatisch Teil der Kenner und profitiert von den entsprechenden zusätzlichen Rechten und Privilegien. Über Aufnahme und Ausschluss von Vereinsmitgliedern in das \[z\]-Gremium entscheidet die Mehrheit des gesamten \[z\]-Gremiums.
+Die Mitglieder des \[z\]-Gremiums dürfen sich im Internet oder auf ihrer Kleidung mit einem `[z]` schmücken. Ein Mitglied wird durch die Aufnahme in das \[z\]-Gremium automatisch Teil der Kenner und profitiert von den entsprechenden zusätzlichen Rechten und Privilegien. Über Aufnahme und Ausschluss von Vereinsmitgliedern in das \[z\]-Gremium entscheidet die Mehrheit des gesamten \[z\]-Gremiums.
 
 ## Die Kenner
 
@@ -146,9 +153,11 @@ Der Serveradministrator kümmert sich um die technischen Belange des ordentliche
 
 Der Serveradministrator ist Mitglied der "Administrator"-Gruppe auf das Git-Repository des Vereins und kontrolliert somit das Erteilen oder Entziehen von Zugang auf den Quelltext der Vereinswebsite.
 
+Er verwaltet die Erstellung, Backup (auf Wunsch), und Löschung von Userhomes von Vereinsmitglieder und stellt sicher, dass Mitglieder den SSH-Zugang dazu nutzen können.
+
 ## Der Event Manager
 
-Die Aufgabe des Event Managers ist es, neue Mitglieder anzuwerben. Dies geschieht durch das Bekanntmachen des Vereins, seines Zwecks, seiner Webseite, seiner Anlässe und seiner Mitglieder bei möglichen Neuzugängern. Für die Ausübung seines Amtes stehen dem Event Manager jährlich CHF 100.– zur Verfügung. Der Event Manager muss jeweils an der GV Rechenschaft über die Ereignisse und Ausgaben ablegen.
+Die Aufgabe des Event Managers ist es, neue Mitglieder anzuwerben. Dies geschieht durch das Bekanntmachen des Vereins, seines Zwecks, seiner Webseite, seiner Anlässe und seiner Mitglieder bei möglichen Neuzugängern. Für die Ausübung seines Amtes stehen dem Event Manager ein jährliches Budget zur Verfügung, welches vom Vorstand mittels Jahresrechnung festgelegt wird. Der Event Manager muss jeweils an der GV Rechenschaft über die Ereignisse und Ausgaben ablegen.
 
 ## Notfallrecht
 
@@ -156,7 +165,7 @@ Um einen Missbrauch der Infrastruktur zu verhindern, behält sich das \[z\]-Grem
 
 ## Auflösung des Vereins
 
-Die Auflösung des Vereins kann mit einfacher Mehrheit durch die GV beschlossen werden, wenn mindestens drei Viertel aller stimmberechtigter Mitglieder an der Versammlung anwesend sind. Nehmen weniger als drei Viertel aller Mitglieder an der Versammlung teil, ist innerhalb eines Monats eine zweite Versammlung abzuhalten. An dieser Versammlung kann der Verein auch dann aufgelöst werden, wenn weniger als drei Viertel der Mitglieder anwesend sind. Bei einer Auflösung des Vereins geht das Vereinsvermögen an die Electronic Frontier Foundation (eff.org).
+Die Auflösung des Vereins kann mit einfacher Mehrheit durch die GV beschlossen werden, wenn mindestens drei Viertel aller stimmberechtigter Mitglieder an der Versammlung anwesend sind. Nehmen weniger als drei Viertel aller Mitglieder an der Versammlung teil, ist innerhalb von drei Monaten eine zweite Versammlung abzuhalten. An dieser Versammlung kann der Verein auch dann aufgelöst werden, wenn weniger als drei Viertel der Mitglieder anwesend sind. Bei einer Auflösung des Vereins geht das Vereinsvermögen an die Electronic Frontier Foundation (eff.org).
 
 ## Haftung
 
@@ -172,7 +181,7 @@ Die ordentliche Verwaltung, regelmässige Überprüfung und Freigabe von Mitteln
 
 ### Revisionsstelle
 
-Auf eine Revisionsstelle wird grundsätzlich verzichtet. Die Wahl und Beauftragung einer solchen kann jedoch durch die GV beantragt werden.
+Auf eine Revisionsstelle wird grundsätzlich verzichtet, sofern Art. 69b ZGB nicht zur Anwendung kommt. Die Wahl und Beauftragung einer Revision kann jedoch durch die GV beantragt werden.
 
 ## Dienstleistungen an Dritte
 
@@ -184,13 +193,12 @@ Der Vorstand hält sich strikt an die allgemeinen Grundsätze aus dem Datenschut
 
 Der Vorstand kann an aktive Mitglieder einen Auszug der aktuellen Mitgliederliste zustellen, achtet aber darauf, nur die folgenden Informationen zu inkludieren: Pseudonym, Aufgabe, Mitgliedsstatus, Ein- oder Austrittsdatum.
 
-Auf der Vereinswebsite werden weder Vereinsmitglieder, noch deren Mitgliedsdaten oder -status, publiziert.
+Auf der Vereinswebsite werden weder Personendaten von Vereinsmitglieder, noch deren Mitgliedsdaten oder -status, öffentlich publiziert.
 
 Der Wunsch über Auskunft darüber, ob und welche Daten einer Person dem Verein bekannt sind oder von diesem bearbeitet werden, sind schriftlich an ein Vorstandsmitglied zu richten.
 
-
 ## Inkrafttreten, Gültigkeit und Version
 
-Die vorliegende `Version 5.0.0` wurde aufgrund der letzten GV vom 23.12.2018 und Vorstandssitzung vom 13.11.2019 gemacht.. Alle Anpassungen zur Vorversion sind via Diff auf die Commits im Git-Repository des Vereins dokumentiert: [https://github.com/zorgch/zorg-verein-docs](https://github.com/zorgch/zorg-verein-docs)
+Die vorliegende `Version 6.0.0` wurde durch die Vorstandssitzung vom 09.12.2026 angestossen. Alle Anpassungen zur Vorversion sind via Diff auf die Commits im Git-Repository des Vereins dokumentiert: [https://github.com/zorgch/zorg-verein-docs](https://github.com/zorgch/zorg-verein-docs)
 
-Diese Version der Statuten wurde vom Vorstand abgesegnet und wird an der GV am 23.12.2019 zur Annahme vorgelegt.
+Diese Version der Statuten wurde vom Vorstand abgesegnet und von der GV am 23.12.2026 angenommen.
