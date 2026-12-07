@@ -8,7 +8,7 @@ Restaurant Gschwend, St.Gallen, 23.12.2025
 - Stimmenzähler: Domi
 
 ## Anwesende Vereinsmitglieder: 18
-- real: Claudio, David, Sandro, Flo, Maria, Matthias Schawalder, Domi, Nico, Bert, Tabea, Vreni, Armin, Christian, Pascal, Oli, Hans, Neu1, Neu2
+- real: Claudio, David, Sandro, Flo, Maria, Matthias Schawalder, Domi, Nico, Bert, Tabea, Vreni, Armin, Christian, Pascal, Oli, Hans, Alexander Metzger, Manuel Graf
 - Absolutes Mehr: 10
 
 ## Nicht anwesende Vereinsmitglieder: 6
@@ -23,7 +23,7 @@ Restaurant Gschwend, St.Gallen, 23.12.2025
 
 ## Bericht des Aktuars
 ### Aktueller Mitgliederstatus
-- 2 Neuzugänge seit letzter GV: Neu1, Neu2
+- 2 Neuzugänge seit letzter GV: Alexander Metzger (vanmetzger), Manuel Graf (grab777)
 - Anzahl Mitglieder: 24 aktiv und 1 Ehrenmitglied
 
 ## Bericht des Kassiers
