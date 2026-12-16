@@ -1,7 +1,7 @@
 Protokoll der 13. Generalversammlung des zorg Verein
 ======
 ---
-Restaurant Gschwend, St.Gallen, 23.12.2025
+Restaurant Cafe Gschwend, St.Gallen, 23.12.2025
 
 # Allgemeines
 - Protokoll: Domi
@@ -31,7 +31,7 @@ Restaurant Gschwend, St.Gallen, 23.12.2025
 - 3 (tschuder, duke, häne)
 
 ### Genehmigung Jahresrechnung 2025 und Budget 2026
-- 17 Ja, 0 Nein, 1 Enthaltungen 
+- 17 Ja, 0 Nein, 1 Enthaltungen
 
 ## Entlastung Vorstand
 - 17 Ja, 0 Nein, 1 Enthaltungen
@@ -52,4 +52,4 @@ Restaurant Gschwend, St.Gallen, 23.12.2025
 - Quizgewinner: Bert
 
 # Abnahme des Protokolls
-**Der Vorstand hat dieses Protokoll via Git Pull-Requests und Merge in den master-Branch abgesegnet.**
+**Der Vorstand hat dieses Protokoll via Git Pull-Requests und Merge in den «approved»-Branch abgesegnet.**
